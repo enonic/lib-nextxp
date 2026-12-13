@@ -9,6 +9,10 @@ plugins {
     id "com.github.node-gradle.node" version "7.1.0"
 }
 
+xp {
+    scriptEngines = ['Nashorn', 'GraalJS']
+}
+
 dependencies {
     implementation xplibs.api.core
     implementation xplibs.event
