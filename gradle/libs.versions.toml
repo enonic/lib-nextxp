@@ -1,6 +1,6 @@
 [versions]
 cache = "3.1.0"
-http-client = "4.0.1"
+http-client = "4.1.0"
 
 [libraries]
 lib-cache = { module = "com.enonic.lib:lib-cache", version.ref = "cache" }
